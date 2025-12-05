@@ -58,11 +58,11 @@ The form uses a `ValidateForm()` function that:
 - There's a syntax error in the JavaScript code on line 63: `let ;` (incomplete variable declaration)
 - The confirm password input ID is `consfirmPassword` (typo) but the script looks for `confirmPassword`
 
-## How to Run
+## How to Run html code
 
 Simply open the `index.html` file in any modern web browser. No server or additional dependencies are required.
 
-## Browser Compatibility
+## Browser Compatibility 
 
 Works with all modern browsers that support:
 - HTML5
