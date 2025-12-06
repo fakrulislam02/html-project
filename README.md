@@ -26,7 +26,7 @@ index.html    - Main HTML file containing the form and validation script
 README.md     - Project documentation
 ```
 
-## Form Fields
+##Form Fields
 
 | Field | Type | Validation Rules |
 |-------|------|------------------|
@@ -36,7 +36,8 @@ README.md     - Project documentation
 | Confirm Password | Password | Must match password field |
 | Phone | Text | Digits only, required |
 
-## Usage
+##Usage
+
 
 1. Open `index.html` in a web browser
 2. Fill in all the required fields
@@ -53,16 +54,16 @@ The form uses a `ValidateForm()` function that:
 - Displays specific error messages for each validation failure
 - Returns `true` only if all fields pass validation
 
-## Known Issues
+##Known Issues
 
 - There's a syntax error in the JavaScript code on line 63: `let ;` (incomplete variable declaration)
 - The confirm password input ID is `consfirmPassword` (typo) but the script looks for `confirmPassword`
 
-## How to Run html code
+##How to Run html code
 
 Simply open the `index.html` file in any modern web browser. No server or additional dependencies are required.
 
-## Browser Compatibility 
+##Browser Compatibility 
 
 Works with all modern browsers that support:
 - HTML5
